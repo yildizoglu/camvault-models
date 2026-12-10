@@ -1,12 +1,12 @@
 # camvault-models
 
 Model files that [camvault](https://github.com/yildizoglu/camvault) downloads on
-demand. Each file is attached to a release; camvault checks its SHA-256 before
-using it.
+demand. Files are stored with Git LFS; camvault checks each file's SHA-256
+before using it.
 
-| File | Release | Size | SHA-256 |
-|---|---|---|---|
-| `rfdetr-large.onnx` | `rfdetr-large-2026` | 130 693 151 bytes | `711dcb9e4fe055260fb0e2662882d218f04a751cd2cdab471fa0210e1d3d9a4f` |
+| File | Size | SHA-256 |
+|---|---|---|
+| `rfdetr-large.onnx` | 130 693 151 bytes | `711dcb9e4fe055260fb0e2662882d218f04a751cd2cdab471fa0210e1d3d9a4f` |
 
 ## rfdetr-large.onnx
 
