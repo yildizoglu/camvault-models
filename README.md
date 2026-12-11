@@ -1,12 +1,25 @@
 # camvault-models
 
 Model files that [camvault](https://github.com/yildizoglu/camvault) downloads on
-demand. Files are stored with Git LFS; camvault checks each file's SHA-256
-before using it.
+demand. They are attached to the
+[`models-1` release](https://github.com/yildizoglu/camvault-models/releases/tag/models-1);
+camvault checks each file's SHA-256 before using it.
 
 | File | Size | SHA-256 |
 |---|---|---|
+| `yolox_l.onnx` | 216 746 733 bytes | `7860ae79de6c89a3c1eb72ae9a2756c0ccfbe04b7791bb5880afabd97855a411` |
 | `rfdetr-large.onnx` | 130 693 151 bytes | `711dcb9e4fe055260fb0e2662882d218f04a751cd2cdab471fa0210e1d3d9a4f` |
+
+## yolox_l.onnx
+
+YOLOX-l by Megvii, the `yolox_l.onnx` file of the
+[YOLOX 0.1.1rc0 release](https://github.com/Megvii-BaseDetection/YOLOX/releases/tag/0.1.1rc0),
+unchanged.
+
+- Input: float32 `[1, 3, 640, 640]`, BGR, raw 0..255, letterboxed to the
+  top-left with grey (114) padding.
+- Output: `[1, 8400, 85]`: box offsets, objectness and 80 COCO class scores
+  on the 8/16/32 stride grids.
 
 ## rfdetr-large.onnx
 
@@ -22,4 +35,4 @@ The weights are not changed.
 - Output `labels`: `[1, 300, 91]` class logits (apply a sigmoid); COCO class
   index 1 is *person*.
 
-See [NOTICE.md](NOTICE.md) for the licence.
+See [NOTICE.md](NOTICE.md) for the licences.
